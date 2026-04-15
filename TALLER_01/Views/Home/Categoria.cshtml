@@ -1,0 +1,30 @@
+﻿@using PyoyectoTest.Models
+@model List<Pelicula>
+
+@{
+    ViewBag.Title = "Categoria";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<main aria-labelledby="title">
+    <h2 id="title">@ViewBag.Title</h2>
+    <hr />
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Nombre de la Película</th>
+                <th>Descripción de Categoría</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Titulo</td>
+                    <td>@item.Tipo_Categoria.descripcion</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</main>
+

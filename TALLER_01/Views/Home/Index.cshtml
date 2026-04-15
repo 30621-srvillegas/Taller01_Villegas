@@ -1,0 +1,47 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+<main>
+    <section class="row" aria-labelledby="aspnetTitle">
+        <h1 id="title">Taller 01</h1>
+        <p class="lead">
+            <ul class="ps-md-5">
+                <li>
+                    Se solicita listar las pelìculas con su respectiva categorìa (en un mismo proyecto)
+                    usando LISTAS (mínimo 4 elementos). Para lo cual, se debe utilizar las
+                    clases de la carpeta  Utilitarios => PelìculaService y CategorìaService.
+                </li>
+                <li>
+                    En el NavBar existen 2 links que se visualizan cuando un usuario esta AUTENTIFICADO:
+                    2.1 Al dar click en Peliculas se visualiza en una tabla la lista de peliculas
+                    incluido los datos del Director de esa pelicula.
+                    (El nombre del director invoca a un MODAL de BootStrap donde se visualiza toda la
+                    informacion del Director).
+                    Al dar click en Categorias se visualiza en una tabla solo el nombre de la pelicula
+                    incluido los datos de la CATEGORIA de esa pelicula.
+                </li>
+                
+            </ul>
+        </p>
+        <p><a href="https://github.com/30621-srvillegas/Tarea_02" class="btn btn-primary btn-md">Learn more &raquo;</a></p>
+    </section>
+
+    <div class="row">
+        <section class="col-md-4" aria-labelledby="gettingStartedTitle">
+            <h2 id="gettingStartedTitle">Nombres</h2>
+            <p>
+                - Steven Ricardo Villegas Proaño
+            </p>
+            <p><a class="btn btn-outline-dark" href="https://github.com/30621-srvillegas/Tarea_02">Learn more &raquo;</a></p>
+        </section>
+        <section class="col-md-4 text-center" aria-labelledby="librariesTitle">
+            <h2 id="librariesTitle">Imagen institucional</h2>
+
+            <img src="@Url.Content("~/imagenes/L00433609.jpg")"
+                 alt="Imagen Institucional"
+                 class="img-fluid rounded-circle d-block mx-auto mb-3"
+                 style="width: 200px; height: 200px; object-fit: cover;" />
+        </section>
+    </div>
+</main>
